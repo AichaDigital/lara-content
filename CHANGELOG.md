@@ -2,7 +2,20 @@
 
 All notable changes to `aichadigital/lara-content` will be documented in this file.
 
-## [0.4.0] - unreleased
+## [0.4.1] - 2026-11-15
+
+### Fixed
+
+- Register the `content` translation namespace in the service provider (AID-2014).
+  The package-tools translation loader derives the namespace from the package
+  short name (`lara-content::`), but the whole package surface resolves
+  translations as `content::` (enums, blocks, layouts, ContactForm), so the
+  namespace never resolved and raw keys rendered (e.g.
+  `PublishStatus::label()` returned `content::enums.publish_status.draft`
+  instead of `Draft`). Explicit `loadTranslationsFrom()` registration; no
+  public-surface change.
+
+## [0.4.0] - 2026-09-29
 
 ### Added
 
