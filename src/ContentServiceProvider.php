@@ -52,6 +52,13 @@ class ContentServiceProvider extends PackageServiceProvider
 
     public function packageRegistered(): void
     {
+        // The package tools translation loader derives the namespace from the
+        // package short name ("lara-content"), but the package public surface
+        // resolves translations as "content::" (config file, views, enums).
+        // Register the "content" namespace explicitly so those keys resolve
+        // instead of rendering the raw key (AID-2014).
+        $this->loadTranslationsFrom(__DIR__.'/../resources/lang', 'content');
+
         $this->registerSingletons();
         $this->registerServices();
     }
