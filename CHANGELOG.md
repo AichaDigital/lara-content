@@ -2,7 +2,7 @@
 
 All notable changes to `aichadigital/lara-content` will be documented in this file.
 
-## [Unreleased]
+## [0.5.0] - 2026-12-13
 
 ### Changed
 
