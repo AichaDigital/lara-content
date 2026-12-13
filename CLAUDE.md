@@ -8,7 +8,7 @@ Paquete de gestion de contenido para Laravel: paginas, posts, bloques y menus. B
 ## Stack Tecnologico
 
 - **PHP**: 8.3+
-- **Laravel**: 12+
+- **Laravel**: 12.77+ o 13.46+
 - **Dependencias**:
   - spatie/laravel-package-tools
   - spatie/laravel-translatable

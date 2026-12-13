@@ -9,7 +9,7 @@
 [![Coverage](https://gitlab.castris.com/aichadigital/lara-content/badges/main/coverage.svg?style=flat-square)](https://gitlab.castris.com/aichadigital/lara-content/-/pipelines)
 [![PHPStan level 6](https://img.shields.io/badge/PHPStan-level%206-green.svg?style=flat-square&logo=php)](https://phpstan.org/)
 [![PHP Version](https://img.shields.io/packagist/php-v/aichadigital/lara-content.svg?style=flat-square&logo=php)](https://packagist.org/packages/aichadigital/lara-content)
-[![Laravel Version](https://img.shields.io/badge/Laravel-12.x%20%7C%2013.x-red.svg?style=flat-square&logo=laravel)](https://laravel.com)
+[![Laravel Version](https://img.shields.io/badge/Laravel-12.77%2B%20%7C%2013.46%2B-red.svg?style=flat-square&logo=laravel)](https://laravel.com)
 [![License](https://img.shields.io/packagist/l/aichadigital/lara-content.svg?style=flat-square)](https://packagist.org/packages/aichadigital/lara-content)
 <!-- AI-BADGES:END -->
 
@@ -40,7 +40,7 @@ Content management package for Laravel with pages, posts, blocks and menus. Supp
 ## Requirements
 
 - PHP 8.3+
-- Laravel 12+
+- Laravel 12.77+ or 13.46+
 - Livewire 3+ (optional, for interactive blocks)
 - **`users.id` UUID v7 char(36)** — `lara-content` is UUID-first (see [ADR-001](docs/ADR-001-uuid-first.md)). The consumer app's `users` table must use UUID v7 as primary key. Setup guide shared with the AichaDigital umbrella: [aichadigital/larabill `setup-uuid.md`](https://github.com/AichaDigital/larabill/blob/main/docs/setup-uuid.md).
 
@@ -340,7 +340,7 @@ Paquete de gestión de contenido para Laravel con páginas, posts, bloques y men
 ## Requisitos
 
 - PHP 8.3+
-- Laravel 12+
+- Laravel 12.77+ o 13.46+
 - Livewire 3+ (opcional, para bloques interactivos)
 - **`users.id` UUID v7 char(36)** — `lara-content` es UUID-first (ver [ADR-001](docs/ADR-001-uuid-first.md)). La tabla `users` de la app consumidora debe usar UUID v7 como clave primaria. Guía de setup compartida con el paraguas AichaDigital: [aichadigital/larabill `setup-uuid.md`](https://github.com/AichaDigital/larabill/blob/main/docs/setup-uuid.md).
 
