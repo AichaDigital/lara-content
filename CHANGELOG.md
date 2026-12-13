@@ -2,6 +2,12 @@
 
 All notable changes to `aichadigital/lara-content` will be documented in this file.
 
+## [Unreleased]
+
+### Changed
+
+- **Minimum framework versions raised to Laravel 12.77 and Laravel 13.46: `illuminate/contracts` is now `^12.77||^13.46`.** Reason: advisory PKSA-t3j2-z489-s8s7 (GHSA-4829-mfp9-g3rr, operator injection in the two-argument form of `whereRelation()`, `wherePivot()` and `whereNot()`) affects `laravel/framework` below 12.77.0 on the 12.x line and below 13.46.0 on the 13.x line. Both Laravel lines stay supported and tested. Applications on an older Laravel release must update the framework within their line; until they do, Composer keeps resolving 0.4.1. No API, schema or configuration change. (AID-2550)
+
 ## [0.4.1] - 2026-11-15
 
 ### Fixed
